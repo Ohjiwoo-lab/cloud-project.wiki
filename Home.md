@@ -8,6 +8,6 @@ HTCondor는 유휴한 컴퓨팅 자원을 마치 하나의 자원처럼 활용�
 
 자세한 내용이 궁금하다면 아래를 참고해주세요!
 
-- [Architecture](https://github.com/Ohjiwoo-lab/cloud-project/wiki/Architecture.md)
+- [Architecture](https://github.com/Ohjiwoo-lab/cloud-project/wiki/Architecture)
 
-- [Manage HTCondor Cluster](https://github.com/Ohjiwoo-lab/cloud-project/wiki/HTCondor.md)
+- [Manage HTCondor Cluster](https://github.com/Ohjiwoo-lab/cloud-project/wiki/HTCondor)
