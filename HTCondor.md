@@ -14,4 +14,4 @@ HTCondor Cluster는 2개로 구성되어 있습니다. 이제 클러스터에 �
 
 [Home](https://github.com/Ohjiwoo-lab/cloud-project/wiki)
 
-[Manage HTCondor Cluster](https://github.com/Ohjiwoo-lab/cloud-project/wiki/HTCondor)
+[Architecture](https://github.com/Ohjiwoo-lab/cloud-project/wiki/Architecture)
