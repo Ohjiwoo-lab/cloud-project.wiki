@@ -26,3 +26,9 @@
 7. SNS에 의해 수행한 작업에 대한 알림 이메일을 발송합니다.
 
 초기에는 설정된 알림이 있는지 일일이 살펴보았지만, 코드가 비효율적이라는 생각이 들어 EventBridge를 이용한 `이벤트 기반 아키텍처`를 도입했습니다.
+
+<hr/>
+
+[Home](https://github.com/Ohjiwoo-lab/cloud-project/wiki)
+
+[Manage HTCondor Cluster](https://github.com/Ohjiwoo-lab/cloud-project/wiki/HTCondor)
