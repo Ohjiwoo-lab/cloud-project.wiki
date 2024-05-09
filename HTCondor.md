@@ -9,3 +9,9 @@
 ![condor status](https://github.com/Ohjiwoo-lab/cloud-project/assets/74577768/20cc2722-06af-4db5-9acb-5ef5c907ecb2)
 
 HTCondor Cluster는 2개로 구성되어 있습니다. 이제 클러스터에 인스턴스를 추가하거나 삭제해보겠습니다.
+
+<hr/>
+
+[Home](https://github.com/Ohjiwoo-lab/cloud-project/wiki)
+
+[Manage HTCondor Cluster](https://github.com/Ohjiwoo-lab/cloud-project/wiki/HTCondor)
