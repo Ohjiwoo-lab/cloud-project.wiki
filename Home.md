@@ -12,6 +12,17 @@ HTCondor는 유휴한 컴퓨팅 자원을 마치 하나의 자원처럼 활용�
 
 - [Manage HTCondor Cluster](https://github.com/Ohjiwoo-lab/cloud-project/wiki/2.-HTCondor)
 
+    - [List Instance](https://github.com/Ohjiwoo-lab/cloud-project/wiki/2.-HTCondor#list-instances)
+    - [Condor Status](https://github.com/Ohjiwoo-lab/cloud-project/wiki/2.-HTCondor#condor-status)
+    - [Add Instance](https://github.com/Ohjiwoo-lab/cloud-project/wiki/2.-HTCondor#add-instance)
+    - [Stop Instance](https://github.com/Ohjiwoo-lab/cloud-project/wiki/2.-HTCondor#stop-instance)
+    - [Terminate Instance](https://github.com/Ohjiwoo-lab/cloud-project/wiki/2.-HTCondor#terminate-instance)
+
 - [Alarm System](https://github.com/Ohjiwoo-lab/cloud-project/wiki/3.-Alarm-System)
+
+    - [Create Alarm](https://github.com/Ohjiwoo-lab/cloud-project/wiki/3.-Alarm-System#create-alarm)
+    - [Confirm Alarm](https://github.com/Ohjiwoo-lab/cloud-project/wiki/3.-Alarm-System#confirm-alarm)
+    - [Modify Alarm](https://github.com/Ohjiwoo-lab/cloud-project/wiki/3.-Alarm-System#modify-alarm)
+    - [Delete Alarm](https://github.com/Ohjiwoo-lab/cloud-project/wiki/3.-Alarm-System#delete-alarm)
 
 - [Connect Instance](https://github.com/Ohjiwoo-lab/cloud-project/wiki/4.-Connect-Instance)
